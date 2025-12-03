@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=h1, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center;">Add Student Form</h1>
+    <form action="" method="post">
+        {% csrf_token %}
+        <label for="">Name:</label>
+        <input type="text" name="student_name">
+        <label for="">Email:</label>
+        <input type="text" name="student_email">
+        <label for="">Age:</label>
+        <input type="text" name="student_age">
+        <label for="">Course:</label>
+        <input type="text" name="student_course">
+
+        <button type="submit">Add Student</button>
+
+    </form>
+</body>
+</html>

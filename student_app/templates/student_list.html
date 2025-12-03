@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        td,tr,th{
+            text-align: center;
+            border: 1px solid black;
+        }
+    </style>
+    <h1 style="text-align: center;">Student List Form</h1>
+    <table style="width: 80%;height: 250px;background-color: blanchedalmond;border-collapse: collapse;margin-left: auto;margin-right: auto;margin-top: 100px;">
+        <th>Name</th>
+        <th>Email</th>
+        <th>Age</th>
+        <th>Course</th>
+        {% for data in student_data %}
+        <tr>
+            <td>{{data.name}}</td>
+            <td>{{data.email}}</td>
+            <td>{{data.age}}</td>
+            <td>{{data.course}}</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+</body>
+</html>
